@@ -1,0 +1,607 @@
+{
+  "name": "Mozambique",
+  "slug": "mozambique",
+  "iso2": "MZ",
+  "accent": "#007168",
+  "capital": "Maputo",
+  "officialName": "Republic of Mozambique",
+  "tagline": "Maputo desks for the Ministry of Health and the identity card",
+  "population": "≈34 million",
+  "departmentsOnline": 8,
+  "languages": [
+    "Portuguese"
+  ],
+  "heroVariant": "minimal",
+  "valueProps": [
+    "Provincial hospital steps written for the Ministry of Health",
+    "Identity-card questions pointed at the Interior",
+    "Province and district routing for Maputo, Beira, and Nampula"
+  ],
+  "priorityServices": [
+    "health",
+    "education",
+    "economy-finance",
+    "interior",
+    "agriculture",
+    "mineral-resources-energy"
+  ],
+  "nationalFocus": "Sending health-center, school, and identity-card files to the Maputo ministry that holds them.",
+  "geo": {
+    "levels": [
+      "Province",
+      "District",
+      "Administrative post"
+    ],
+    "regions": [
+      {
+        "name": "Maputo",
+        "districts": [
+          {
+            "name": "Katembe",
+            "areas": [
+              "Katembe",
+              "Incassane",
+              "Guachene"
+            ]
+          },
+          {
+            "name": "Boane",
+            "areas": [
+              "Boane",
+              "Mahubo",
+              "Matola-Rio"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Maputo City",
+        "districts": [
+          {
+            "name": "KaMpfumo",
+            "areas": [
+              "Sommerschield",
+              "Polana",
+              "Coop"
+            ]
+          },
+          {
+            "name": "KaMavota",
+            "areas": [
+              "Mavalane",
+              "Hulene",
+              "Laulane"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Nampula",
+        "districts": [
+          {
+            "name": "Nampula City",
+            "areas": [
+              "Muatala",
+              "Natikiri",
+              "Namutequeliua"
+            ]
+          },
+          {
+            "name": "Nacala",
+            "areas": [
+              "Nacala",
+              "Maiaia",
+              "Muanona"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Sofala",
+        "districts": [
+          {
+            "name": "Beira",
+            "areas": [
+              "Macuti",
+              "Ponta Gêa",
+              "Munhava"
+            ]
+          },
+          {
+            "name": "Dondo",
+            "areas": [
+              "Dondo",
+              "Mafambisse",
+              "Savane"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Cabo Delgado",
+        "districts": [
+          {
+            "name": "Pemba",
+            "areas": [
+              "Paquitequete",
+              "Cimento",
+              "Natite"
+            ]
+          },
+          {
+            "name": "Montepuez",
+            "areas": [
+              "Montepuez",
+              "Nairoto",
+              "Mirate"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Zambézia",
+        "districts": [
+          {
+            "name": "Quelimane",
+            "areas": [
+              "Icidua",
+              "Sangariveira",
+              "Coalane"
+            ]
+          },
+          {
+            "name": "Mocuba",
+            "areas": [
+              "Mocuba",
+              "Mugeba",
+              "Namanjavira"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Gaza",
+        "districts": [
+          {
+            "name": "Xai-Xai",
+            "areas": [
+              "Xai-Xai",
+              "Praia",
+              "Chongoene"
+            ]
+          },
+          {
+            "name": "Chókwè",
+            "areas": [
+              "Chókwè",
+              "Lionde",
+              "Macarretane"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Tete",
+        "districts": [
+          {
+            "name": "Tete City",
+            "areas": [
+              "Matundo",
+              "Samora Machel",
+              "Degue"
+            ]
+          },
+          {
+            "name": "Moatize",
+            "areas": [
+              "Moatize",
+              "Kaphiridzanje",
+              "Zobue"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Presidential republic. The elected president is head of state and head of government and appoints the ministers.",
+  "executive": "President Daniel Chapo is head of state and head of government. Verified 2 December 2026. FRELIMO holds the presidency. The ministries below are the ones that administer resident services.",
+  "repoDescription": "Mozambique citizen desk for President Daniel Chapo's government, the Ministry of Health, and the identity services of the Interior in Maputo.",
+  "sources": [
+    "https://www.portaldogoverno.gov.mz/",
+    "https://en.wikipedia.org/wiki/Government_of_Mozambique"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Ministry of Health",
+      "icon": "Stethoscope",
+      "description": "The Ministry of Health runs central hospitals, provincial hospitals, and health centers.",
+      "services": [
+        {
+          "name": "Health center file",
+          "description": "A patient opens a file at a health center Residents of Mozambique file this with Ministry of Health."
+        },
+        {
+          "name": "Referral to a central hospital",
+          "description": "A provincial hospital refers a patient to a central hospital Residents of Mozambique file this with Ministry of Health."
+        },
+        {
+          "name": "Child health card",
+          "description": "A center updates a child health card Residents of Mozambique file this with Ministry of Health."
+        }
+      ],
+      "commonIssues": [
+        "In Mozambique, which counter accepts Health center file when the applicant lives outside the main city",
+        "A Referral to a central hospital file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Child health card after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Health center file packet, matching the civil identity record.",
+        "Scan Referral to a central hospital supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Health center file",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A patient opens a file at a health center Residents of Mozambique file this with Ministry of Health."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Health center file form must match the identity document Mozambique already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Health center file at Ministry of Health and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Ministry of Education and Human Development",
+      "icon": "GraduationCap",
+      "description": "Education and Human Development runs public schools and examinations Residents of Mozambique use Ministry of Education and Human Development for this work.",
+      "services": [
+        {
+          "name": "Public school place",
+          "description": "Parents seek a place in a public school Residents of Mozambique file this with Ministry of Education and Human Development."
+        },
+        {
+          "name": "Examination result",
+          "description": "A candidate requests an examination result Residents of Mozambique file this with Ministry of Education and Human Development."
+        },
+        {
+          "name": "School transfer",
+          "description": "A pupil moving districts asks for a transfer paper Residents of Mozambique file this with Ministry of Education and Human Development."
+        }
+      ],
+      "commonIssues": [
+        "In Mozambique, which counter accepts Public school place when the applicant lives outside the main city",
+        "A Examination result file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on School transfer after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Public school place packet, matching the civil identity record.",
+        "Scan Examination result supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Public school place",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Parents seek a place in a public school Residents of Mozambique file this with Ministry of Education and Human Development."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Public school place form must match the identity document Mozambique already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Public school place at Ministry of Education and Human Development and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "economy-finance",
+      "name": "Ministry of Economy and Finance",
+      "icon": "Banknote",
+      "description": "Economy and Finance oversees the tax authority and customs Residents of Mozambique use Ministry of Economy and Finance for this work.",
+      "services": [
+        {
+          "name": "NUIT tax number",
+          "description": "A person or business obtains a NUIT tax number Residents of Mozambique file this with Ministry of Economy and Finance."
+        },
+        {
+          "name": "Tax declaration",
+          "description": "A taxpayer files the declaration the tax authority requires Residents of Mozambique file this with Ministry of Economy and Finance."
+        },
+        {
+          "name": "Customs declaration",
+          "description": "An importer files a customs declaration Residents of Mozambique file this with Ministry of Economy and Finance."
+        }
+      ],
+      "commonIssues": [
+        "In Mozambique, which counter accepts NUIT tax number when the applicant lives outside the main city",
+        "A Tax declaration file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Customs declaration after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the NUIT tax number packet, matching the civil identity record.",
+        "Scan Tax declaration supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "NUIT tax number",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A person or business obtains a NUIT tax number Residents of Mozambique file this with Ministry of Economy and Finance."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the NUIT tax number form must match the identity document Mozambique already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge NUIT tax number at Ministry of Economy and Finance and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "interior",
+      "name": "Ministry of the Interior",
+      "icon": "Shield",
+      "description": "The Interior issues the identity card and supervises provincial administration Residents of Mozambique use Ministry of the Interior for this work.",
+      "services": [
+        {
+          "name": "Identity card",
+          "description": "Citizens apply for the bilhete de identidade Residents of Mozambique file this with Ministry of the Interior."
+        },
+        {
+          "name": "Birth registration",
+          "description": "Parents register a birth Residents of Mozambique file this with Ministry of the Interior."
+        },
+        {
+          "name": "Residence confirmation",
+          "description": "A district confirms residence Residents of Mozambique file this with Ministry of the Interior."
+        }
+      ],
+      "commonIssues": [
+        "In Mozambique, which counter accepts Identity card when the applicant lives outside the main city",
+        "A Birth registration file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Residence confirmation after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Identity card packet, matching the civil identity record.",
+        "Scan Birth registration supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Identity card",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Citizens apply for the bilhete de identidade Residents of Mozambique file this with Ministry of the Interior."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Identity card form must match the identity document Mozambique already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Identity card at Ministry of the Interior and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture",
+      "name": "Ministry of Agriculture and Rural Development",
+      "icon": "Wheat",
+      "description": "Agriculture and Rural Development registers farmers and extension services Residents of Mozambique use Ministry of Agriculture and Rural Development for this work.",
+      "services": [
+        {
+          "name": "Farmer registration",
+          "description": "A farmer registers with the district agriculture office Residents of Mozambique file this with Ministry of Agriculture and Rural Development."
+        },
+        {
+          "name": "Input list",
+          "description": "A grower checks a seasonal input list Residents of Mozambique file this with Ministry of Agriculture and Rural Development."
+        },
+        {
+          "name": "Livestock movement paper",
+          "description": "A keeper asks which movement paper is required Residents of Mozambique file this with Ministry of Agriculture and Rural Development."
+        }
+      ],
+      "commonIssues": [
+        "In Mozambique, which counter accepts Farmer registration when the applicant lives outside the main city",
+        "A Input list file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Livestock movement paper after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Farmer registration packet, matching the civil identity record.",
+        "Scan Input list supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Farmer registration",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A farmer registers with the district agriculture office Residents of Mozambique file this with Ministry of Agriculture and Rural Development."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Farmer registration form must match the identity document Mozambique already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Farmer registration at Ministry of Agriculture and Rural Development and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mineral-resources-energy",
+      "name": "Ministry of Mineral Resources and Energy",
+      "icon": "Zap",
+      "description": "This ministry covers mining licences and EDM, the power utility Residents of Mozambique use Ministry of Mineral Resources and Energy for this work.",
+      "services": [
+        {
+          "name": "EDM connection",
+          "description": "A household applies for an EDM power connection Residents of Mozambique file this with Ministry of Mineral Resources and Energy."
+        },
+        {
+          "name": "Mining licence query",
+          "description": "An operator asks which mining licence applies Residents of Mozambique file this with Ministry of Mineral Resources and Energy."
+        },
+        {
+          "name": "Outage report",
+          "description": "A neighborhood reports an outage Residents of Mozambique file this with Ministry of Mineral Resources and Energy."
+        }
+      ],
+      "commonIssues": [
+        "In Mozambique, which counter accepts EDM connection when the applicant lives outside the main city",
+        "A Mining licence query file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Outage report after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the EDM connection packet, matching the civil identity record.",
+        "Scan Mining licence query supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "EDM connection",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A household applies for an EDM power connection Residents of Mozambique file this with Ministry of Mineral Resources and Energy."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the EDM connection form must match the identity document Mozambique already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge EDM connection at Ministry of Mineral Resources and Energy and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "labour-social-security",
+      "name": "Ministry of Labour and Social Security",
+      "icon": "HandHeart",
+      "description": "Labour and Social Security records employment and social security Residents of Mozambique use Ministry of Labour and Social Security for this work.",
+      "services": [
+        {
+          "name": "Social security registration",
+          "description": "A formal worker registers with social security Residents of Mozambique file this with Ministry of Labour and Social Security."
+        },
+        {
+          "name": "Labour complaint",
+          "description": "A worker files a labour complaint Residents of Mozambique file this with Ministry of Labour and Social Security."
+        },
+        {
+          "name": "Benefit claim",
+          "description": "An insured person claims a benefit Residents of Mozambique file this with Ministry of Labour and Social Security."
+        }
+      ],
+      "commonIssues": [
+        "In Mozambique, which counter accepts Social security registration when the applicant lives outside the main city",
+        "A Labour complaint file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Benefit claim after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Social security registration packet, matching the civil identity record.",
+        "Scan Labour complaint supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Social security registration",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A formal worker registers with social security Residents of Mozambique file this with Ministry of Labour and Social Security."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Social security registration form must match the identity document Mozambique already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Social security registration at Ministry of Labour and Social Security and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sea-fisheries",
+      "name": "Ministry of the Sea, Inland Waters and Fisheries",
+      "icon": "Fish",
+      "description": "This ministry licenses sea and inland fisheries Residents of Mozambique use Ministry of the Sea, Inland Waters and Fisheries for this work.",
+      "services": [
+        {
+          "name": "Artisanal fishing licence",
+          "description": "A fisher applies for an artisanal licence Residents of Mozambique file this with Ministry of the Sea, Inland Waters and Fisheries."
+        },
+        {
+          "name": "Vessel paper",
+          "description": "An owner updates a fishing-vessel paper Residents of Mozambique file this with Ministry of the Sea, Inland Waters and Fisheries."
+        },
+        {
+          "name": "Landing declaration",
+          "description": "A skipper files a landing declaration Residents of Mozambique file this with Ministry of the Sea, Inland Waters and Fisheries."
+        }
+      ],
+      "commonIssues": [
+        "In Mozambique, which counter accepts Artisanal fishing licence when the applicant lives outside the main city",
+        "A Vessel paper file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Landing declaration after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Artisanal fishing licence packet, matching the civil identity record.",
+        "Scan Vessel paper supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Artisanal fishing licence",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A fisher applies for an artisanal licence Residents of Mozambique file this with Ministry of the Sea, Inland Waters and Fisheries."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Artisanal fishing licence form must match the identity document Mozambique already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Artisanal fishing licence at Ministry of the Sea, Inland Waters and Fisheries and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
